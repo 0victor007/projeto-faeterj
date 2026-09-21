@@ -1,5 +1,4 @@
 <?php
-// Script PHP Gerado Aleatoriamente
 
 function gerarDadosAleatorios($quantidade = 5) {
     $resultados = [];
